@@ -15,7 +15,7 @@
 /// prunes exactly the choice points created since that invocation began.
 
 ///|
-/// Interpreter state. Create with `Ctx::new()`.
+/// Interpreter state. Create with `Ctx()`.
 pub struct Ctx {
   clauses : Array[Clause]
   choice_stack : Array[Array[Bool]]
