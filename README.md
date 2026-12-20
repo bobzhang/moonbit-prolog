@@ -44,7 +44,7 @@ import { "bobzhang/prolog/lib" @lib }
 
 // cmd/main/main.mbt
 fn main {
-  let ctx = @lib.Ctx::new()
+  let ctx = @lib.Ctx()
   let on_solution = fn(_s : Array[Option[@lib.Term]], qvars : Array[(String, Int)]) -> Bool {
     for pair in qvars {
       let (name, id) = pair
