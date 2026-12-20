@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "bobzhang/prolog/lib"
 
 // Values
@@ -38,7 +38,7 @@ pub struct Ctx {
   mut output : String
   mut halting : Bool
 }
-pub fn Ctx::new() -> Self
+pub fn Ctx::Ctx() -> Self
 pub fn Ctx::query(Self, Array[Term], Array[(String, Int32)], (Array[Term?], Array[(String, Int32)]) -> Bool) -> (Int32, Bool)
 pub fn Ctx::submit(Self, String, (Array[Term?], Array[(String, Int32)]) -> Bool) -> Submit
 pub fn Ctx::take_output(Self) -> String
