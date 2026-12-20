@@ -29,7 +29,7 @@ fn flush_output(ctx : @lib.Ctx) -> Unit {
 
 ///|
 async fn main_async() -> Unit {
-  let ctx = @lib.Ctx::new()
+  let ctx = @lib.Ctx()
   let mut buf = ""
   while true {
     match @stdio.stdin.read_until("\n") {

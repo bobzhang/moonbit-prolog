@@ -40,7 +40,7 @@ pub enum Submit {
 }
 
 ///|
-pub fn Ctx::new() -> Ctx {
+pub fn Ctx::Ctx() -> Ctx {
   let ctx = Ctx::{
     clauses: [],
     choice_stack: [],

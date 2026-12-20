@@ -1,6 +1,6 @@
 ///|
 test "member enumerates all solutions" {
-  let ctx = @lib.Ctx::new()
+  let ctx = @lib.Ctx()
   let values : Array[String] = []
   let result = ctx.submit("?- member(X, [a, b, c]).", (subst, vars) => {
     values.push(@lib.pretty(subst, @lib.Var(vars[0].1)))
@@ -12,7 +12,7 @@ test "member enumerates all solutions" {
 
 ///|
 test "cut commits to the first member" {
-  let ctx = @lib.Ctx::new()
+  let ctx = @lib.Ctx()
   let values : Array[String] = []
   let result = ctx.submit("?- member(X, [a, b, c]), !.", (subst, vars) => {
     values.push(@lib.pretty(subst, @lib.Var(vars[0].1)))

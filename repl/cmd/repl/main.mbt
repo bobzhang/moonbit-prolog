@@ -65,7 +65,7 @@ fn flush_output(ctx : @lib.Ctx) -> Unit {
 
 ///|
 fn main {
-  let ctx = @lib.Ctx::new()
+  let ctx = @lib.Ctx()
   let interactive = isatty(0) != 0
   let mut buf = ""
   while true {
