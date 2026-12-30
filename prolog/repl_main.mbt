@@ -32,7 +32,7 @@ async fn main_async() -> Unit {
   let ctx = @lib.Ctx()
   let mut buf = ""
   while true {
-    match @stdio.stdin.read_until("\n") {
+    match @stdio.stdin.text.read_until("\n") {
       None => {
         flush_output(ctx)
         return
@@ -82,6 +82,6 @@ async fn main_async() -> Unit {
 }
 
 ///|
-fn main {
-  @async.run_async_main(main_async)
+async fn main {
+  main_async()
 }
